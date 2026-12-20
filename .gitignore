@@ -1,0 +1,19 @@
+# 编译产物
+bin/
+obj/
+publish/
+*.user
+*.suo
+
+# 第三方二进制与依赖（自行下载，见 README）
+*.exe
+*.dll
+*.pdb
+
+# 下载工具的输出目录
+video-downloader/**/downloads/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
